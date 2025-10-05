@@ -33,5 +33,8 @@ function love.keypressed(key)
         player.jump()
     elseif key == "escape" then
         love.event.quit()
+    elseif key == "r" then
+        -- Reload the game (Ctrl+R or R key)
+        love.event.quit("restart")
     end
 end
