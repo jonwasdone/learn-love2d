@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# LÖVE2D build files
+*.love
+
+# Lua compiled files
+*.luac
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
